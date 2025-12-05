@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>
+        <%= title || 'Suscriptores' %>
+    </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-light">
+
+    <!-- ENCABEZADO -->
+    <header class="bg-dark text-white p-3 mb-3">
+        <div class="container">
+            <h1 class="h3 mb-0">Sistema de Suscriptores</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row">
+
+            <!-- MENÚ LATERAL -->
+            <nav class="col-md-3 mb-3">
+                <div class="list-group">
+                    <a href="/" class="list-group-item list-group-item-action">Inicio</a>
+                    <a href="/suscriptores" class="list-group-item list-group-item-action">Menú Suscriptores</a>
+                    <a href="/suscriptores/nuevo" class="list-group-item list-group-item-action">Nuevo Suscriptor</a>
+                    <a href="/suscriptores/todos" class="list-group-item list-group-item-action">Todos</a>
+                    <a href="/suscriptores/rango" class="list-group-item list-group-item-action">Por rango de fechas</a>
+                </div>
+            </nav>
+
+            <!-- CONTENIDO PRINCIPAL -->
+            <main class="col-md-9 mb-3">
+                <%- body %>
+            </main>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-2 mt-auto">
+        <div class="container text-center">
+            <small>Desarrollado por Judith - <%= new Date().getFullYear() %></small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

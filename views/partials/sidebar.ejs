@@ -1,0 +1,50 @@
+<div class="sidebar bg-dark text-white d-flex flex-column p-3">
+    
+    <a href="/" class="d-flex align-items-center mb-3 text-white text-decoration-none">
+        <span class="fs-4">Menú Suscriptores</span>
+    </a>
+
+    <hr class="text-secondary">
+
+    <ul class="nav nav-pills flex-column mb-auto">
+
+        <li class="nav-item">
+            <a href="/suscriptores/nuevo" class="nav-link text-white">
+                <i class="bi bi-plus-circle me-2"></i>
+                Crear
+            </a>
+        </li>
+        <li>
+            <a href="/suscriptores/rango" class="nav-link text-white">
+                <i class="bi bi-calendar-range me-2"></i>
+                Consultar por rango
+            </a>
+        </li>
+
+        <li>
+            <a href="/suscriptores/todos" class="nav-link text-white">
+                <i class="bi bi-list-columns me-2"></i>
+                Consultar todo
+            </a>
+        </li>
+
+    </ul>
+
+    <hr class="text-secondary">
+
+    <div class="dropdown">
+        <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle"
+           data-bs-toggle="dropdown" aria-expanded="false">
+            <img src="https://github.com/mdo.png" width="32" height="32" class="rounded-circle me-2">
+            <strong>Usuario</strong>
+        </a>
+
+        <ul class="dropdown-menu dropdown-menu-dark text-small shadow">
+            <li><a class="dropdown-item" href="#">Perfil</a></li>
+            <li><a class="dropdown-item" href="#">Configuración</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Cerrar sesión</a></li>
+        </ul>
+    </div>
+
+</div>
